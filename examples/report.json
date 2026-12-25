@@ -1,0 +1,66 @@
+{
+  "app_name": "Demo Mobile App",
+  "generated_at": "2026-12-25T09:50:50.851916+00:00",
+  "total_reviews": 8,
+  "average_rating": 2.88,
+  "health_score": 46,
+  "sentiment_breakdown": {
+    "positive": 3,
+    "neutral": 1,
+    "negative": 4
+  },
+  "store_breakdown": {
+    "play_store": 4,
+    "app_store": 4
+  },
+  "clusters": [
+    {
+      "name": "crashes_stability",
+      "count": 2,
+      "negative_count": 2,
+      "avg_rating": 1.5,
+      "sample_quotes": [
+        "App crashes on startup after the latest update and freezes on the splash screen.",
+        "Still crashing when exporting PDF reports. Battery drain is also heavy."
+      ]
+    },
+    {
+      "name": "performance_speed",
+      "count": 2,
+      "negative_count": 1,
+      "avg_rating": 3.0,
+      "sample_quotes": [
+        "Great features overall, easy to use, just slightly slow loading large dashboards.",
+        "Still crashing when exporting PDF reports. Battery drain is also heavy."
+      ]
+    },
+    {
+      "name": "auth_onboarding",
+      "count": 1,
+      "negative_count": 1,
+      "avg_rating": 2.0,
+      "sample_quotes": [
+        "Login with FaceID fails and OTP keeps timing out. Very frustrating."
+      ]
+    },
+    {
+      "name": "billing_subscriptions",
+      "count": 1,
+      "negative_count": 1,
+      "avg_rating": 1.0,
+      "sample_quotes": [
+        "Double charged for my subscription and still waiting on a refund from billing."
+      ]
+    },
+    {
+      "name": "ui_ux",
+      "count": 3,
+      "negative_count": 0,
+      "avg_rating": 4.33,
+      "sample_quotes": [
+        "Super fast and clean UI! The new dark mode feels smooth and reliable.",
+        "Awesome update! Very helpful notifications and clean layout."
+      ]
+    }
+  ]
+}

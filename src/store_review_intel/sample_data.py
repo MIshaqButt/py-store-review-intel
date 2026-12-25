@@ -1,0 +1,68 @@
+from .analyzer import Review
+
+SAMPLE_REVIEWS: list[Review] = [
+    Review(
+        id="gp-101",
+        store="play_store",
+        rating=5,
+        version="2.4.1",
+        author="Amina K.",
+        text="Super fast and clean UI! The new dark mode feels smooth and reliable.",
+    ),
+    Review(
+        id="gp-102",
+        store="play_store",
+        rating=1,
+        version="2.4.1",
+        author="Tariq M.",
+        text="App crashes on startup after the latest update and freezes on the splash screen.",
+    ),
+    Review(
+        id="as-201",
+        store="app_store",
+        rating=2,
+        version="2.4.0",
+        author="Daniel R.",
+        text="Login with FaceID fails and OTP keeps timing out. Very frustrating.",
+    ),
+    Review(
+        id="as-202",
+        store="app_store",
+        rating=4,
+        version="2.4.1",
+        author="Sana H.",
+        text="Great features overall, easy to use, just slightly slow loading large dashboards.",
+    ),
+    Review(
+        id="gp-103",
+        store="play_store",
+        rating=1,
+        version="2.4.1",
+        author="Omar Z.",
+        text="Double charged for my subscription and still waiting on a refund from billing.",
+    ),
+    Review(
+        id="as-203",
+        store="app_store",
+        rating=5,
+        version="2.4.1",
+        author="Elena P.",
+        text="Awesome update! Very helpful notifications and clean layout.",
+    ),
+    Review(
+        id="gp-104",
+        store="play_store",
+        rating=2,
+        version="2.4.1",
+        author="Bilal S.",
+        text="Still crashing when exporting PDF reports. Battery drain is also heavy.",
+    ),
+    Review(
+        id="as-204",
+        store="app_store",
+        rating=3,
+        version="2.4.1",
+        author="Nadia F.",
+        text="Works fine for daily checks but the checkout button looks confusing on small screens.",
+    ),
+]
